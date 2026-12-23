@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 122" width="1200" height="122" fill="none">
+  <defs>
+    <clipPath id="la-clip-l">
+      <rect x="116" y="14" width="1068" height="94" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="122" rx="8" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="116" y="14" width="1068" height="94" rx="4" fill="#F6F8FA" stroke="#E1E4E8" stroke-width="0.8"/>
+
+  <!-- Channel labels -->
+  <text x="20" y="37" fill="#57606A" font-family="ui-monospace, monospace" font-size="11" font-weight="600">CLK</text>
+  <text x="20" y="64" fill="#0969DA" font-family="ui-monospace, monospace" font-size="11" font-weight="600">PARITY_OK</text>
+  <text x="20" y="92" fill="#1A7F37" font-family="ui-monospace, monospace" font-size="11" font-weight="600">ALU_OUT</text>
+
+  <!-- Vertical timing grid -->
+  <g stroke="#D0D7DE" stroke-width="0.6" stroke-dasharray="2 3">
+    <line x1="220" y1="14" x2="220" y2="108"/>
+    <line x1="360" y1="14" x2="360" y2="108"/>
+    <line x1="500" y1="14" x2="500" y2="108"/>
+    <line x1="640" y1="14" x2="640" y2="108"/>
+    <line x1="780" y1="14" x2="780" y2="108"/>
+    <line x1="920" y1="14" x2="920" y2="108"/>
+    <line x1="1060" y1="14" x2="1060" y2="108"/>
+  </g>
+
+  <g clip-path="url(#la-clip-l)">
+    <!-- CLK scrolling square wave -->
+    <path d="M 116 40 L 156 40 L 156 26 L 196 26 L 196 40 L 236 40 L 236 26 L 276 26 L 276 40 L 316 40 L 316 26 L 356 26 L 356 40 L 396 40 L 396 26 L 436 26 L 436 40 L 476 40 L 476 26 L 516 26 L 516 40 L 556 40 L 556 26 L 596 26 L 596 40 L 636 40 L 636 26 L 676 26 L 676 40 L 716 40 L 716 26 L 756 26 L 756 40 L 796 40 L 796 26 L 836 26 L 836 40 L 876 40 L 876 26 L 916 26 L 916 40 L 956 40 L 956 26 L 996 26 L 996 40 L 1036 40 L 1036 26 L 1076 26 L 1076 40 L 1116 40 L 1116 26 L 1156 26 L 1156 40 L 1196 40 L 1196 26 L 1236 26 L 1236 40 L 1276 40"
+          stroke="#57606A" stroke-width="1.4" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-80 0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- PARITY_OK scrolling signal -->
+    <path d="M 116 54 L 276 54 L 276 68 L 316 68 L 316 54 L 556 54 L 556 68 L 596 68 L 596 54 L 836 54 L 836 68 L 876 68 L 876 54 L 1116 54 L 1116 68 L 1156 68 L 1156 54 L 1396 54"
+          stroke="#0969DA" stroke-width="1.5" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-280 0" dur="5.2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- ALU_OUT scrolling bus transitions -->
+    <path d="M 116 95 L 180 95 L 190 81 L 340 81 L 350 95 L 490 95 L 500 81 L 670 81 L 680 95 L 820 95 L 830 81 L 1000 81 L 1010 95 L 1180 95 L 1190 81 L 1340 81"
+          stroke="#1A7F37" stroke-width="1.5" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-160 0" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Moving trigger cursor -->
+    <line x1="116" y1="14" x2="116" y2="108" stroke="#0969DA" stroke-width="1" opacity="0.45">
+      <animate attributeName="x1" values="116;1184" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="116;1184" dur="6s" repeatCount="indefinite"/>
+    </line>
+  </g>
+</svg>

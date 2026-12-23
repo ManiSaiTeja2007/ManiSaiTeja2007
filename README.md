@@ -1,75 +1,132 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ManiSaiTeja2007/ManiSaiTejaBejjalaPortfolio/main/assets/readme-cyber-banner.gif" alt="Mani Sai Teja Bejjala - Cyber-Glow Frontier" style="width:100%; max-width:800px; border-radius:10px; box-shadow: 0 0 15px rgba(0, 255, 255, 0.6), 0 0 25px rgba(255, 0, 127, 0.4);">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Mani Sai Teja Bejjala — Hardware, VLSI, Quantum Microarchitecture, Physics Simulation" src="assets/header-light.svg" width="100%">
+</picture>
+
+<br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Cyberway&size=35&duration=4000&color=00FFFF&lines=HI,+I'M+MANI+SAI+TEJA+BEJJALA;A+CYBER-GLOW+FRONTEND+DEVELOPER" alt="HI, I'M MANI SAI TEJA BEJJALA">
+  <a href="mailto:manisaiteja2007@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/bejjala-mani-sai-teja">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ManiSaiTeja2007/Portfolio">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.kaggle.com/bejjalamanisaiteja">Kaggle</a> &nbsp;·&nbsp;
+  <a href="https://manisaitejabejjala.hashnode.dev">Hashnode</a> &nbsp;·&nbsp;
+  <a href="https://dev.to/manisaiteja2007">Dev.to</a> &nbsp;·&nbsp;
+  <a href="https://twitter.com/manisaiteja_b">X</a>
 </p>
 
-<p style="color:#E0E0E0;">A passionate <b>Frontend Developer</b> and B-Tech ECE student at <b>IIIT Sri City, Chittoor</b>, India. I'm driven by a desire to craft impactful web experiences and explore cutting-edge technology solutions. My expertise spans crafting responsive and intuitive web interfaces alongside building robust IoT systems. I thrive on combining technical precision with creative design to forge seamless, user-centric applications in the digital frontier.</p>
+<br>
 
-<p>
-  <img src="https://img.shields.io/badge/Status-Online_and_Coding-00FF88?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1A1A&color=28A745" alt="Status: Online and Coding">
-</p>
+ECE undergraduate at **IIIT Sri City** building hardware-grounded systems across **VLSI/RTL verification**, **fault-tolerant quantum circuits**, **numerical simulation**, and **low-level software** in Rust, C/C++, and Go.
+
+<br>
 
 ---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/-SYSTEMS%20%26%20SKILLS-1A1A1A?style=for-the-badge&color=00FFFF&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPGcgaWQ9IkZvcmNlX3RyYW5zZmxvcm1fMTMiIGRhdGEtbmFtZT0iRm9yY2UgdHJhbnNmbG9ybSAxMyI%2BPGcgZGF0YS1uYW1lPSJUb29scyI%2BPjxwYXRoIGQ9Ik01LjU1NiAxNi43MjJhLjguOCAwIDAgMC0uMTExLS40NGwxLjQzNi0yLjQ4N2EuOC44IDAgMCAwLS4wNzgtLjk5LjguOCAwIDAgMC0uODk2LS4yNzNsLS40NDYuMjU1LS4zOTktLjY5MXoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJtOC4zMTIgNy4xNTYuODQ0LS40ODYuMTA2LjE4NWEuOC44IDAgMCAwLS40NzYgMS40NDlsLS44NDQuNDg2YS44LjggMCAwIDAtLjk5LS40NzdjLjQyMi0uNzMyLjgyMS0xLjQyLjAyMi0xLjQyWiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik03LjY3NSA4LjMyOGwuOTg3LS41NWEuOC44IDAgMCAwIC40NzctLjk5LjguOCAwIDAgMC0uOTktLjQ3N2wtLjk4Ny41NWEuOC44IDAgMCAwLS40NzYuOTlIMTQuNzg0YS44LjggMCAwIDAgLjExMS40NGwtMS40MzYgMi40ODdhLjguOCAwIDAgMCwuMDc4Ljk5LjguOCAwIDAgMC44OTYuMjczbC40NDYtLjI1NS4zOTkuNjkxYS44LjggMCAwIDAgLjg5Ni4yNzMuOC44IDAgMCAwLS4wNzguOTlMMTIuODg4IDE2LjQ2YS44LjggMCAwIDAtLjk5LjQ3Ny44LjggMCAwIDAtLjQ3Ny0uOTlsLjk4Ny0uNTVhLjguOCAwIDAgMC45OS0uNDc3LjguOCAwIDAgMC0uNDc3LS45OWwtLjk4Ny0uNTVaIiBmaWxsPSIjZmZmIi8%2BPGcgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTE2LjkyNSA4LjQ3NmEuOC44IDAgMCAwLS45OTEuNDc3bC0uOTg3LjU1YS44LjggMCAwIDAgLS40NzYuOTlhLjguOCAwIDAgMCAuOTkuNDc3bC45ODctLjU1YS44LjggMCAwIDAgLjQ3Ny0uOTlRMjIuNDMyIDEyIDIyLjMyNiAxMmEuOC44IDAgMCAwLS4xMTEtLjQ0bC0xLjQzNi0yLjQ4N2EuOC44IDAgMCAwLS4wNzgtLjk5LjguOCAwIDAgMC0uODk2LS4yNzNsLS40NDYuMjU1LS4zOTktLjY5MWEuOC44IDAgMCAwLS44OTYtLjI3My44LjggMCAwIDAtLjA3OC45OUwyMC4yNDMgMTYuMTg1YS44LjggMCAwIDAgLS45OS40NzcuOC44IDAgMCAwLS40NzctLjk5bC45ODctLjU1YS44LjggMCAwIDAgLjk5LS40NzcuOC44IDAgMCAwIC40NzcuOTlMMTguNTU3IDIwLjAzYS44LjggMCAwIDAgLjk5LS40NzcuOC44IDAgMCAwIC40NzctLjk5bC0uOTg3LS41NWEuOC44IDAgMCAwLS45OS40NzcuOC44IDAgMCAwLS40NzctLjk5LjguOCAwIDAgMC0uMTU2LS42NDdoLS41OTVhLjguOCAwIDAgMC0uNDc3Ljk5bC0uOTg3LjU1YS44LjggMCAwIDAtLjk5LS40NzcuOC44IDAgMCAwLS40NzcuOTlsLjk4Ny41NWEuOC44IDAgMCAwLS40NzcuOTkuOC44IDAgMCAwIC45OS40NzdsLjk4Ny0uNTVhLjguOCAwIDAgMC40NzcuOTkuaC4xMTRhLjguOCAwIDAgMC0uNzY3LS40MzhhLjguOCAwIDAgMC0uNjI2Ljc3NmwuMDM0LjM3NmE4LjUzNyA4LjUzNyAwIDAgMSAxMS41MTUgMi41NDFhLjguOCAwIDAgMC0uOTY2LS4yMTdsLjg1MyAxLjQ3OWEuOC44IDAgMCAwIC43MTEuNjI4LjguOCAwIDAgMC42MTEtLjgyM2wtLjAzNi0uMzlhNi45MjYgNi45MjYgMCAwIDAgLTguNDIzLTQuMTY2bC4xMTYtLjIyNWEuOC44IDAgMCAwIC4wMjgtLjAxMWEuOC44IDAgMCAwIC41MjMtLjc5My44LjggMCAwIDAtLjg0LS41NjhaTTEyIDMuOTlhOC41NzIgOC41NzIgMCAwIDEgMy41ODUgNC42MjlhOC40NDkgOC40NDkgMCAwIDEtMS4xMjMtMS4zODhhLjguOCAwIDAgMC0uNzY3LS4yMTdhLjguOCAwIDAgMC0uNTUyLjYzMWwtLjAzNC4zNzZhOC40NDkgOC40NDkgMCAwIDEtMy44MTUgMi40ODlhLjguOCAwIDAgMC0uNzY3LjIxN2EuOC44IDAgMCAwLS41NTItLjYzMUw2LjkyMiA5LjI1NmEuOC44IDAgMCAwLS42MjYtLjc3Ni44LjggMCAwIDAtLjc2Ny40MzhBMi45MTggMi45MTggMCAwIDAgMy44MDQgMTIuMDlhLjguOCAwIDAgMC0uMTE2LjIyNUExMC4xOTMgMTAuMTkzIDAgMCAwIDAgMTcuOTVhLjguOCAwIDAgMC0uMDMuODE5LjguOCAwIDAgMC43NC40NzZsMS40NzkuODUzYS44LjggMCAwIDAgLjcyNS0uMDY1LjguOCAwIDAgMC41MjMtLjc5M2wtLjAyOS0uMjU1YTYuODI4IDYuODI4IDAgMCAxIDguNTk4LTQuMjU2LjguOCAwIDAgMC0uMjEzLS45ODNhLjguOCAwIDAgMC0uOTY2LS4yMTZMOS41NTcgMTIuNjY2YS44LjggMCAwIDAtLjk2Ni0uMjE3LjguOCAwIDAgMC0uNTUyLjYzMWwtLjAyOS4yNTVhNi44MjggNi44MjggMCAwIDEtMS41ODMtNS40MTZhLjguOCAwIDAgMC0uNzY3LS4yMTdBOC41NzIgOC41NzIgMCAwIDEgMTIuMjk1IDIuMjgzWiIvPjwvZz48L2c%2BPC9zdmc%2B" />
-</p>
+<br>
 
-### <b style="color:#00FFCC;">Frontend & Web Development</b>
-HTML5, CSS3, JavaScript, React, Angular, Express, Node.js, D3.js
+## Selected Work
 
-### <b style="color:#00FFCC;">Programming & Core Systems</b>
-C, C++, Python, Java, Bash, Linux, Git, Docker, Kubernetes, Arduino, Unity
+<br>
 
-### <b style="color:#00FFCC;">Data & Cloud Architecture</b>
-MongoDB, MySQL, PostgreSQL, AWS, Firebase
+### [Quantum ALU 3D Studio](https://github.com/ManiSaiTeja2007/QC)
 
-### <b style="color:#00FFCC;">DevOps & Specialized Tools</b>
-Jenkins, Postman, MATLAB
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logic-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/logic-light.svg">
+  <img alt="Logic analyzer waveform showing CLK, PARITY_OK, and ALU_OUT" src="assets/logic-light.svg" width="100%">
+</picture>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,express,nodejs,d3js&theme=dark&perline=8" alt="Frontend & Web Development Skills" /><br/>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,bash,linux,git,docker,kubernetes,arduino,unity&theme=dark&perline=8" alt="Programming & Core Systems Skills" /><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,firebase&theme=dark&perline=8" alt="Databases & Cloud Architecture Skills" /><br/>
-  <img src="https://skillicons.dev/icons?i=jenkins,postman,matlab&theme=dark&perline=8" alt="DevOps & Specialized Tools" />
-</p>
+<br>
 
----
+Replication of *Moghimi, Reshadinezhad, & Rubio (2026)*, *IEEE TETC* ([DOI](https://doi.org/10.1109/TETC.2026.3696481)) — a 7-qubit, 75-gate parity-preserving Clifford+T ALU verified independently with synthesizable Verilog (`iverilog` / `vvp`) against Qiskit Aer.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/-CONNECT%20IN%20THE%20CYBERSPACE-1A1A1A?style=for-the-badge&color=FF007F&logo=signal&logoColor=white" alt="Connect in the Cyberspace" />
-</p>
+- ~11×–15× speedup via multi-tier LRU caching · **86/86 pytest** · **8/8 browser E2E**
 
-<p>
-  <a href="https://github.com/ManiSaiTeja2007" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
-  <a href="https://www.kaggle.com/bejjalamanisaiteja" target="_blank"><img src="https://skillicons.dev/icons?i=kaggle&theme=dark" alt="Kaggle" /></a>
-  <a href="https://manisaitejabejjala.hashnode.dev" target="_blank"><img src="https://skillicons.dev/icons?i=hashnode&theme=dark" alt="Hashnode Blog" /></a>
-  <a href="https://discord.com/users/manisaiteja7509" target="_blank"><img src="https://www.vectorlogo.zone/logos/discord/discord-icon.svg" alt="Discord" width="40" height="40" /></a>
-  <a href="https://codepen.io/bejjala-mani-sai-teja" target="_blank"><img src="https://skillicons.dev/icons?i=codepen&theme=dark" alt="CodePen" /></a>
-  <a href="https://dev.to/manisaiteja2007" target="_blank"><img src="https://skillicons.dev/icons?i=devto&theme=dark" alt="Dev.to" /></a>
-  <a href="https://twitter.com/manisaiteja_b" target="_blank"><img src="https://skillicons.dev/icons?i=x&theme=dark" alt="X (formerly Twitter)" /></a>
-  <a href="https://linkedin.com/in/bejjala-mani-sai-teja" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a>
-</p>
-<p style="color:#00FFCC;">
-  📧 <b>Direct Neural Link:</b> <a href="mailto:manisaiteja2007@gmail.com" style="color:#00FFCC; text-decoration: none;">manisaiteja2007@gmail.com</a>
-</p>
+<br><br>
+
+### [Space Debris Tracker](https://github.com/ManiSaiTeja2007/space-debris-tracker)
+
+<a href="https://github.com/ManiSaiTeja2007/space-debris-tracker">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/orbit-light.svg">
+    <img alt="Orbital propagation and B-plane conjunction screening animation" src="assets/orbit-light.svg" width="100%">
+  </picture>
+</a>
+
+<br>
+
+Multi-language orbit-determination pipeline coupling a **Rust** physics core (`nalgebra`, `sgp4`, `rayon`) with Python orchestration, R statistics, and a Streamlit dashboard.
+
+- RK4 (J2/J3/J4, drag, SRP, 3rd-body) · Batch LS, EKF & UKF · Parallel Foster 2D `P_c` screening
+
+<br>
 
 ---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/-DIGITAL%20FOOTPRINT%20STATS-1A1A1A?style=for-the-badge&color=00FFCC&logo=activitypub&logoColor=white" alt="Digital Footprint Stats" />
-</p>
+<br>
 
-<p align="left">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manisaiteja2007&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="35%" alt="Top Languages" />
-  <p align="laeft">
-    <img src="https://github-readme-stats.vercel.app/api?username=manisaiteja2007&theme=aura&hide_border=true&include_all_commits=true&count_private=true" width="50%" alt="GitHub Stats" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=manisaiteja2007&theme=aura&hide_border=true" width="50%" alt="Streak Stats" />
-</p>
+## More Repositories
+
+| Repository | Stack | Focus |
+| :--- | :--- | :--- |
+| [AeroProxy](https://github.com/ManiSaiTeja2007/AeroProxy) | Go · memberlist | L7 proxy with EWMA routing, circuit breaker & gossip sync |
+| [Flash-Port](https://github.com/ManiSaiTeja2007/Flash-Port) | Go · TypeScript | 8-port UDP transfer engine with pacing, STUN & tar/zip streaming |
+| [code-visualizer](https://github.com/ManiSaiTeja2007/code-visualizer) | Python · SQLite | 3D stack/heap tracer & SQL pipeline (`< 5 ms` cached runs) |
+| [NutriGuard](https://github.com/ManiSaiTeja2007/NutriGuard) | Kotlin | Edge AI deterministic packaging understanding |
+| [Difference-Checker](https://github.com/ManiSaiTeja2007/Difference-Checker) | TypeScript | Client-side diff tool for code, PDFs & spreadsheets |
+| [fileTofolderConverter](https://github.com/ManiSaiTeja2007/fileTofolderConverter) | Python | Bidirectional Markdown ↔ folder CLI |
+
+<br>
 
 ---
 
-<p style="color:#E0E0E0;">🌟 <b>CYBER-FACT</b>: I love blending my ECE background with frontend development, constantly experimenting with new tech stacks to create innovative projects that seamlessly bridge hardware and software, pushing the boundaries of digital creation!</p>
+<br>
+
+## Stack
+
+**Hardware & Quantum:** `Verilog` · `iverilog` · `Qiskit Aer` · `Arduino` · `MATLAB`  
+**Simulation & Systems:** `Rust` · `C / C++` · `Go` · `Python` · `R` · `Linux` · `Docker`  
+**Interfaces:** `TypeScript` · `React` · `Three.js` · `FastAPI` · `Kotlin`
+
+<br>
+
+---
+
+<br>
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ManiSaiTeja2007&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ManiSaiTeja2007&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&bg_color=ffffff">
+    <img height="158" src="https://github-readme-stats.vercel.app/api?username=ManiSaiTeja2007&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&bg_color=ffffff" alt="GitHub Stats">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ManiSaiTeja2007&layout=compact&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ManiSaiTeja2007&layout=compact&include_all_commits=true&count_private=true&theme=default&hide_border=true&bg_color=ffffff">
+    <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManiSaiTeja2007&layout=compact&include_all_commits=true&count_private=true&theme=default&hide_border=true&bg_color=ffffff" alt="Top Languages">
+  </picture>
+</p>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ManiSaiTeja2007&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3fb950&area=true&area_color=58a6ff&hide_border=true&custom_title=Contribution%20Activity">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ManiSaiTeja2007&bg_color=ffffff&color=24292f&line=0969da&point=1a7f37&area=true&area_color=0969da&hide_border=true&custom_title=Contribution%20Activity">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManiSaiTeja2007&bg_color=ffffff&color=24292f&line=0969da&point=1a7f37&area=true&area_color=0969da&hide_border=true&custom_title=Contribution%20Activity" width="96%" alt="Contribution Activity">
+  </picture>
+</p>
+
+<br>
+
+---
+
+<p align="center">
+  <sub>Open to hardware, VLSI, quantum computing &amp; simulation work — <a href="mailto:manisaiteja2007@gmail.com">manisaiteja2007@gmail.com</a></sub>
+</p>
