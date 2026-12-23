@@ -76,7 +76,6 @@ Multi-language orbit-determination pipeline coupling a **Rust** physics core (`n
 | [Flash-Port](https://github.com/ManiSaiTeja2007/Flash-Port) | Go · TypeScript | 8-port UDP transfer engine with pacing, STUN & tar/zip streaming |
 | [code-visualizer](https://github.com/ManiSaiTeja2007/code-visualizer) | Python · SQLite | 3D stack/heap tracer & SQL pipeline (`< 5 ms` cached runs) |
 | [NutriGuard](https://github.com/ManiSaiTeja2007/NutriGuard) | Kotlin | Edge AI deterministic packaging understanding |
-| [fileTofolderConverter](https://github.com/ManiSaiTeja2007/fileTofolderConverter) | Python | Bidirectional Markdown ↔ folder CLI |
 
 <br>
 
